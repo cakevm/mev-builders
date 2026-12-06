@@ -258,5 +258,15 @@
     "extra_data": "Flowbuild (flowbuild.xyz)",
     "signing": "NotSupported",
     "account_required": false
+  },
+  {
+    "name": "ZEAM",
+    "identifier": "zeam",
+    "website": "https://builder.zeamlabs.com",
+    "searcher_rpc": "https://builder.zeamlabs.com",
+    "mev_share_rpc": null,
+    "extra_data": "ZEAM (builder.zeamlabs.com)",
+    "signing": "Required",
+    "account_required": false
   }
 ]
